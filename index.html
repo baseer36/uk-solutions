@@ -26,7 +26,7 @@ body{font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--
 h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;color:var(--navy)}
 .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:6px}
-header{position:sticky;top:0;z-index:50;background:rgba(250,247,241,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:50;background:rgba(250,247,241,.97);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:70px}
 .logo{font-family:Fraunces,serif;font-weight:700;font-size:1.45rem;color:var(--navy);text-decoration:none;white-space:nowrap}
 .logo span{color:var(--gold)}.logo small{display:block;font-family:Manrope;font-size:.62rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--mut)}
@@ -111,6 +111,55 @@ footer p{margin:12px 0}
 .nav nav{display:none;position:absolute;top:70px;left:0;right:0;background:var(--ivory);flex-direction:column;gap:0;padding:10px 22px 18px;border-bottom:1px solid var(--line)}
 .nav nav.open{display:flex}.menu-btn{display:block}.nav .btn{display:none}
 .frame.small{right:0}.badge-chip{left:0}.offer{padding:34px 22px}.cta .btn{flex:1;white-space:nowrap;padding:12px 14px;font-size:.95rem}}
+
+/* ===== polish v2 ===== */
+::selection{background:#0e7c6b;color:#fff}
+header{transition:box-shadow .25s;background:var(--ivory);backdrop-filter:none}header.scrolled{box-shadow:0 10px 30px rgba(12,35,64,.12)}
+footer{padding-bottom:104px}
+.nav nav a{position:relative}.nav nav a::after{content:"";position:absolute;left:0;bottom:4px;height:2px;width:0;background:var(--gold);transition:width .25s}
+.nav nav a:hover::after{width:100%}
+.hero{background:radial-gradient(820px 460px at 94% -10%,rgba(217,171,74,.26),transparent),radial-gradient(700px 460px at -8% 112%,rgba(14,124,107,.18),transparent),radial-gradient(rgba(12,35,64,.07) 1px,transparent 1.4px);background-size:auto,auto,26px 26px}
+.pill{display:inline-flex;align-items:center;gap:9px;background:#fff;border:1.5px solid #e3cf9d;color:#6d5310;font-weight:800;font-size:.86rem;padding:9px 17px;border-radius:999px;text-decoration:none;box-shadow:0 8px 20px rgba(185,138,47,.16);transition:.2s}
+.pill:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(185,138,47,.24)}
+.pill .dot{width:9px;height:9px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(14,124,107,.18)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:36px}
+.stat{background:rgba(255,255,255,.78);backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:16px;padding:16px 14px;text-align:center}
+.stat b{font-family:Fraunces,serif;font-size:1.7rem;color:var(--navy);display:block;line-height:1.1}
+.stat span{color:var(--mut);font-size:.76rem;font-weight:700;line-height:1.35;display:block;margin-top:3px}
+.strip{background:var(--navy);color:#e8cf8f}
+.strip-in{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center;align-items:center;padding-top:16px;padding-bottom:16px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:.74rem}
+.strip i{font-style:normal;color:rgba(232,207,143,.45);font-size:.55rem}
+.sec-head .eyebrow{display:flex;align-items:center;gap:12px}
+.sec-head .eyebrow::after{content:"";height:2px;width:54px;background:linear-gradient(90deg,var(--gold),transparent);border-radius:2px}
+.card{position:relative}
+.shot{position:relative;overflow:hidden}.shot img{transition:transform .5s ease}
+.card:hover .shot img{transform:scale(1.045)}
+.status{position:absolute;top:44px;right:12px;z-index:2;background:rgba(12,35,64,.88);color:#fff;font-size:.66rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;padding:5px 11px;border-radius:999px}
+.status::before{content:"● ";color:#3ddc97;font-size:.55rem;vertical-align:2px}
+.tag{background:linear-gradient(120deg,#e3f2ee,#f7ecd2)}
+.visit span{display:inline-block;transition:transform .2s}.visit:hover span{transform:translateX(4px)}
+.svc .card{transition:.25s}.svc .card:hover{transform:translateY(-5px);border-color:rgba(232,207,143,.55);box-shadow:0 22px 44px rgba(0,0,0,.32)}
+.step{transition:.25s}.step:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#e3cf9d}
+.monogram{position:relative;overflow:hidden;background:radial-gradient(420px 300px at 85% -10%,rgba(217,171,74,.4),transparent),linear-gradient(150deg,var(--navy),#14365f)}
+.monogram::after{content:"";position:absolute;inset:16px;border:1.5px solid rgba(232,207,143,.4);border-radius:20px;pointer-events:none}
+.offer{background:radial-gradient(720px 380px at 92% -20%,rgba(217,171,74,.35),transparent),linear-gradient(150deg,#0c2340,#123a66);border:0;color:#eaf1f8;box-shadow:0 30px 60px rgba(12,35,64,.28)}
+.offer h2{color:#fff}.offer p{color:#b9cbdd}.offer .eyebrow{color:#e8cf8f}
+.offer li{background:rgba(255,255,255,.09);border:1px solid rgba(232,207,143,.4);color:#f3e3b3}
+details{transition:border-color .2s}details[open]{border-color:#e3cf9d}
+summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:Fraunces,serif;font-size:1.5rem;color:var(--gold);line-height:1;flex:none}
+details[open] summary::after{content:"–"}
+.final-panel{background:radial-gradient(680px 360px at 8% -20%,rgba(14,124,107,.5),transparent),linear-gradient(150deg,#0a5f52,#0c2340);border-radius:28px;padding:56px 30px;color:#eaf6f2;box-shadow:0 30px 60px rgba(10,95,82,.3)}
+.final-panel h2{color:#fff}.final-panel p{color:#c4ddd6}
+.final-panel .btn.ghost{color:#fff!important;border-color:rgba(255,255,255,.5)}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 32px rgba(37,211,102,.45);transition:.2s}
+.wa-float:hover{transform:translateY(-3px) scale(1.04)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}.strip-in{gap:8px 16px;font-size:.66rem}.final-panel{padding:40px 20px}.wa-float{right:16px;bottom:16px;width:54px;height:54px}.hero .urdu{padding-right:74px}footer{padding-bottom:96px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.card:hover,.btn:hover,.step:hover{transform:none}}
 </style>
 </head>
 <body>
@@ -125,18 +174,28 @@ footer p{margin:12px 0}
 
 <div class="hero"><div class="wrap hero-grid">
 <div>
-<p class="eyebrow">Abdul Baseer — Website + SEO</p>
+<a class="pill" href="#offer"><span class="dot"></span>Complete SEO website — half market price <span aria-hidden="true">→</span></a>
+<p class="eyebrow" style="margin-top:20px">Abdul Baseer — Website + SEO</p>
 <h1>Your customers search Google. Make sure they find <em>you</em> — not your competitor.</h1>
 <p class="lead">I build fast, SEO-optimized websites for new businesses, online sellers, madrasahs and schools — Semantic SEO, Google-compliant content, mobile-first design, tested twice and approved by you before launch.</p>
 <p class="urdu" lang="ur" dir="rtl">نیا کاروبار، آن لائن فروخت، مدرسہ یا اسکول — مکمل SEO ویب سائٹ، مارکیٹ سے آدھی قیمت میں۔</p>
 <div class="cta"><a class="btn" href="#work">See Real Projects</a><a class="btn ghost" href="https://wa.me/923471979580?text=Hi%20Abdul%2C%20I%20want%20a%20website.">WhatsApp Me</a></div>
-<div class="proof"><span><b>9</b> real projects &amp; systems</span><span><b>6</b> live websites managed</span><span>US · UK/Europe · Pakistan · UAE</span><span><b>14-day</b> Search Console tracking</span></div>
+<div class="stats">
+<div class="stat"><b>9</b><span>Real projects &amp; systems</span></div>
+<div class="stat"><b>6</b><span>Live websites managed</span></div>
+<div class="stat"><b>4</b><span>Markets: US · UK/EU · PK · UAE</span></div>
+<div class="stat"><b>14d</b><span>Search Console tracking</span></div>
+</div>
 </div>
 <div class="hero-visual">
 <div class="frame"><div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="shots/elearningayah.jpg" alt="Ayah E-Learning Institute website — online Quran classes for UK and Europe" width="960" height="600" fetchpriority="high"></div>
 <div class="frame small"><div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="shots/naqshcarpets.jpg" alt="Naqsh Carpets website — custom rugs made to order in Ajman" width="960" height="600"></div>
 <div class="badge-chip">Tested twice before launch<span>Your preview approval, always</span></div>
 </div>
+</div></div>
+
+<div class="strip" aria-label="Specialities"><div class="wrap strip-in">
+<span>Semantic SEO</span><i>◆</i><span>Google Compliance</span><i>◆</i><span>WooCommerce</span><i>◆</i><span>Local SEO</span><i>◆</i><span>Quran Academies</span><i>◆</i><span>Social Video Systems</span>
 </div></div>
 
 <section id="work"><div class="wrap">
@@ -147,31 +206,31 @@ footer p{margin:12px 0}
 </div>
 <div class="grid" id="grid">
 <article class="card" data-cat="tools">
-<div class="shot"><div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="shots/baseertools.jpg" alt="BaseerTools.com — website preview" width="960" height="600" loading="lazy"></div>
+<div class="shot"><span class="status">Live</span><div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="shots/baseertools.jpg" alt="BaseerTools.com — website preview" width="960" height="600" loading="lazy"></div>
 <div class="card-body"><span class="tag">Tools · United States</span><h3>BaseerTools.com</h3><p>Free payroll and time calculators for small US employers — timesheet, overtime, PTO and wage tools, each page with its own design.</p><ul><li>Semantic SEO, page by page</li><li>Google compliance framework</li><li>Search Console tracking every 14 days</li></ul><a class="visit" href="https://baseertools.com" target="_blank" rel="noopener">Visit live site <span aria-hidden="true">→</span></a></div></article>
 <article class="card" data-cat="education">
-<div class="shot"><div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="shots/elearningayah.jpg" alt="Ayah E-Learning Institute — website preview" width="960" height="600" loading="lazy"></div>
+<div class="shot"><span class="status">Live</span><div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="shots/elearningayah.jpg" alt="Ayah E-Learning Institute — website preview" width="960" height="600" loading="lazy"></div>
 <div class="card-body"><span class="tag">Education · UK & Europe</span><h3>Ayah E-Learning Institute</h3><p>Online Quran academy for UK and Europe families — courses, GBP/EUR fees, free-trial admissions and a daily animated Reels system.</p><ul><li>UK/Europe keyword targeting</li><li>Admission form + WhatsApp flow</li><li>Trust and safeguarding pages</li></ul><a class="visit" href="https://elearningayah.com" target="_blank" rel="noopener">Visit live site <span aria-hidden="true">→</span></a></div></article>
 <article class="card" data-cat="education">
-<div class="shot"><div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="shots/almiftah.jpg" alt="Al-Miftah Quran Academy — website preview" width="960" height="600" loading="lazy"></div>
+<div class="shot"><span class="status">Live</span><div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="shots/almiftah.jpg" alt="Al-Miftah Quran Academy — website preview" width="960" height="600" loading="lazy"></div>
 <div class="card-body"><span class="tag">Education · EN / AR / UR</span><h3>Al-Miftah Quran Academy</h3><p>Quran academy website in English, Arabic and Urdu — live one-to-one classes, clear fees and measured SEO improvement in batches.</p><ul><li>Multilingual with correct RTL</li><li>Semantic SEO in measured batches</li><li>Fees + free-trial enrolment</li></ul><a class="visit" href="https://almiftahquranacademy.com" target="_blank" rel="noopener">Visit live site <span aria-hidden="true">→</span></a></div></article>
 <article class="card" data-cat="content">
-<div class="shot"><div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="shots/molananoman.jpg" alt="Molana Noman — Books & Khutbat — website preview" width="960" height="600" loading="lazy"></div>
+<div class="shot"><span class="status">Live</span><div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="shots/molananoman.jpg" alt="Molana Noman — Books & Khutbat — website preview" width="960" height="600" loading="lazy"></div>
 <div class="card-body"><span class="tag">Content Library · Urdu</span><h3>Molana Noman — Books & Khutbat</h3><p>Digital library of books and 62 khutbat volumes with Urdu and English descriptions, PDF reading and safe, verified deployment.</p><ul><li>62 khutbat volumes catalogued</li><li>Book library + PDF reader</li><li>Urdu content SEO</li></ul><a class="visit" href="https://molananoman.com" target="_blank" rel="noopener">Visit live site <span aria-hidden="true">→</span></a></div></article>
 <article class="card" data-cat="commerce">
-<div class="shot"><div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="shots/ukorganicspk.jpg" alt="UK Organics Pakistan — website preview" width="960" height="600" loading="lazy"></div>
+<div class="shot"><span class="status">Live</span><div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="shots/ukorganicspk.jpg" alt="UK Organics Pakistan — website preview" width="960" height="600" loading="lazy"></div>
 <div class="card-body"><span class="tag">WooCommerce · Pakistan</span><h3>UK Organics Pakistan</h3><p>WooCommerce store for shilajit, Sidr honey, white kilao and dry fruits — product SEO, COD checkout, reviews and local SEO.</p><ul><li>Product keyword depth</li><li>LocalBusiness schema + local SEO</li><li>WhatsApp + COD ordering</li></ul><a class="visit" href="https://ukorganicspk.com" target="_blank" rel="noopener">Visit live site <span aria-hidden="true">→</span></a></div></article>
 <article class="card" data-cat="commerce">
-<div class="shot"><div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="shots/naqshcarpets.jpg" alt="Naqsh Carpets — website preview" width="960" height="600" loading="lazy"></div>
+<div class="shot"><span class="status">Live</span><div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="shots/naqshcarpets.jpg" alt="Naqsh Carpets — website preview" width="960" height="600" loading="lazy"></div>
 <div class="card-body"><span class="tag">Commerce · UAE</span><h3>Naqsh Carpets</h3><p>Custom made-to-order rugs from Ajman — a large product catalogue built for search traffic, updated carefully and safely.</p><ul><li>Catalogue SEO structure</li><li>Made-to-order enquiries</li><li>Safe, measured updates</li></ul><a class="visit" href="https://naqshcarpets.com" target="_blank" rel="noopener">Visit live site <span aria-hidden="true">→</span></a></div></article>
 <article class="card" data-cat="commerce">
-<div class="shot"><div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="shots/abuyaman.jpg" alt="Abu Yaman Travel & Tours — website preview" width="960" height="600" loading="lazy"></div>
+<div class="shot"><span class="status">Launching</span><div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="shots/abuyaman.jpg" alt="Abu Yaman Travel & Tours — website preview" width="960" height="600" loading="lazy"></div>
 <div class="card-body"><span class="tag">Travel · Redesign, launching</span><h3>Abu Yaman Travel & Tours</h3><p>Premium eight-page travel website redesign for a licensed Peshawar agency — Umrah, Hajj guidance, work and visit visas. Launching with fresh rates.</p><ul><li>Premium emerald and gold design</li><li>Honest, licence-safe content</li><li>Social video system</li></ul><span class="visit muted">Preview available on request</span></div></article>
 <article class="card" data-cat="content">
-<div class="shot"><div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="shots/paycheck.jpg" alt="Paycheck Math USA — website preview" width="960" height="600" loading="lazy"></div>
+<div class="shot"><span class="status">Channel</span><div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="shots/paycheck.jpg" alt="Paycheck Math USA — website preview" width="960" height="600" loading="lazy"></div>
 <div class="card-body"><span class="tag">Social System · USA</span><h3>Paycheck Math USA</h3><p>US payroll Reels channel — animated voiceover videos across Facebook, Instagram, YouTube and TikTok, with daily performance analysis.</p><ul><li>Animated voiceover Reels</li><li>Hook and retention system</li><li>Daily spike-check lessons</li></ul><a class="visit" href="https://www.youtube.com/channel/UCP4eJo1xkloBFrDHG26gVkg" target="_blank" rel="noopener">Watch on YouTube <span aria-hidden="true">→</span></a></div></article>
 <article class="card" data-cat="content">
-<div class="shot"><div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="shots/owner.jpg" alt="Owner Math USA — website preview" width="960" height="600" loading="lazy"></div>
+<div class="shot"><span class="status">Channel</span><div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="shots/owner.jpg" alt="Owner Math USA — website preview" width="960" height="600" loading="lazy"></div>
 <div class="card-body"><span class="tag">Social System · USA</span><h3>Owner Math USA</h3><p>Owner and 1099 money-math channel — commission, contractor and seller math in daily Shorts with searchable dollar-hook titles.</p><ul><li>Searchable exact-phrase titles</li><li>Multi-platform scheduling</li><li>Audience-first topics</li></ul><a class="visit" href="https://www.youtube.com/@OwnerMathUSA" target="_blank" rel="noopener">Watch on YouTube <span aria-hidden="true">→</span></a></div></article>
 </div>
 </div></section>
@@ -217,7 +276,7 @@ footer p{margin:12px 0}
 </ul>
 </div></div></section>
 
-<section style="padding-top:0"><div class="wrap"><div class="offer">
+<section id="offer" style="padding-top:0"><div class="wrap"><div class="offer">
 <p class="eyebrow">Current Offer</p>
 <h2>Complete SEO Website — at Half the Market Price</h2>
 <p>For new businesses, online sellers, madrasahs and schools. Message me for your exact quote — no hidden charges, no ranking promises, just honest, tested work.</p>
@@ -234,12 +293,13 @@ footer p{margin:12px 0}
 <details><summary>What do you need from me to start?</summary><p>Your business details, your services or products, and any logo or photos you have. Message me on WhatsApp or email and I will guide you step by step.</p></details>
 </div></section>
 
-<section class="final" style="padding-top:0"><div class="wrap">
+<section class="final" style="padding-top:0"><div class="wrap"><div class="final-panel">
 <h2>Ready to be found on Google?</h2>
 <p>Tell me about your business, store, madrasah or school. I will reply with the honest next step — audit first, no pressure.</p>
 <div class="cta" style="justify-content:center"><a class="btn" href="https://wa.me/923471979580?text=Hi%20Abdul%2C%20I%20want%20a%20website.">Message on WhatsApp</a><a class="btn ghost" href="mailto:abdulbaseer134@gmail.com">Email abdulbaseer134@gmail.com</a></div>
-</div></section>
+</div></div></section>
 
+<a class="wa-float" href="https://wa.me/923471979580?text=Hi%20Abdul%2C%20I%20saw%20your%20portfolio%20and%20want%20a%20website." aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg></a>
 <footer><div class="wrap">
 <a class="logo" href="#">UK <span>Solutions</span></a>
 <p>Abdul Baseer — Website + SEO<br><a href="mailto:abdulbaseer134@gmail.com">abdulbaseer134@gmail.com</a> · <a href="https://wa.me/923471979580">WhatsApp</a></p>
@@ -255,6 +315,12 @@ b.classList.add('on');b.setAttribute('aria-pressed','true');
 var f=b.dataset.f;
 document.querySelectorAll('#grid .card').forEach(function(c){c.style.display=(f==='all'||c.dataset.cat===f)?'flex':'none';});
 });});
+var hdr=document.querySelector('header');
+addEventListener('scroll',function(){hdr.classList.toggle('scrolled',scrollY>10);},{passive:true});
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+document.querySelectorAll('.card,.step,.stat,.sec-head,.offer,.final-panel,details').forEach(function(el){el.classList.add('reveal');io.observe(el);});
+}
 </script>
 </body>
 </html>
