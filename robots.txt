@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://baseer36.github.io/uk-solutions/sitemap.xml
